@@ -1,0 +1,8 @@
+{
+  "name": "Policy-Aware Gemini Chat",
+  "description": "A Gemini-powered chat application that answers questions based on uploaded policy documents (PDF, Images).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
